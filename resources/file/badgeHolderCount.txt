@@ -1,0 +1,6 @@
+badge,count
+about,16
+symptoms,14
+treatment,11
+prevent,38
+game,6

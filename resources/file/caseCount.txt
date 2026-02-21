@@ -1,0 +1,10 @@
+city,count
+total,30
+CityD,10
+cityB,7
+cityC,6
+cityF,3
+cityA,2
+cityH,2
+cityE,2
+cityG,1
